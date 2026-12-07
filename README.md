@@ -21,10 +21,17 @@ PowerShell is a powerful command-line shell and scripting language developed by 
 - Cmdlets (pronounced "command-lets") are the building blocks of PowerShell. They are lightweight commands that perform specific operations.
 - **Syntax**: `Verb-Noun` (e.g., `Get-Process`, `Set-Item`, `New-User`)
 - **Example**:
+-   <img width="1920" height="892" alt="GET PROCESS" src="https://github.com/user-attachments/assets/88302419-d18f-4784-9630-f49716f328e1" />
+    <img width="1920" height="892" alt="get service" src="https://github.com/user-attachments/assets/b16da85f-837f-4448-82cf-726106cd6a38" />
+
+
     ```powershell
     Get-Process          # Lists all running processes
-    Get-Service          # Displays all services on the system
-    Get-EventLog -LogName Security  # Retrieves security event logs
+    Get-Service          # Displays all services on the syst
+    Get-EventLog -LogName Security  # Retrieves security event log
+
+<img width="1920" height="892" alt="event logs" src="https://github.com/user-attachments/assets/230a1b9c-1447-4174-95f3-1d37d16965dd" />
+
     ```
  
 ### 2.2 **Scripts**
